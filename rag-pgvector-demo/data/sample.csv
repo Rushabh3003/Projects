@@ -1,0 +1,6 @@
+id,title,body,category,year
+1,Vector databases,"A vector database stores embeddings and supports approximate nearest-neighbour search over them, so you can retrieve semantically similar text instead of exact keyword matches.",infrastructure,2023
+2,Why chunking matters,"Splitting documents into chunks changes what retrieval can see. Chunks that are too small lose context; chunks that are too large dilute the embedding and pull in irrelevant text.",retrieval,2024
+3,Re-ranking,"A cross-encoder re-ranker scores each candidate against the query jointly rather than comparing two independent embeddings, which usually fixes the top-k ordering that pure vector similarity gets wrong.",retrieval,2024
+4,pgvector,"pgvector is a Postgres extension that adds a vector column type plus distance operators, letting you keep embeddings next to your relational data instead of running a separate vector service.",infrastructure,2023
+5,Hybrid search,"Hybrid search combines BM25 keyword scoring with dense vector similarity, which helps for queries containing rare identifiers, product codes or names that embeddings represent poorly.",retrieval,2025

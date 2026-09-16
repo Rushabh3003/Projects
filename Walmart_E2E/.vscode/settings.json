@@ -1,0 +1,13 @@
+{
+  "sqltools.connections": [
+    {
+      "name": "walmart_db (local)",
+      "driver": "PostgreSQL",
+      "server": "localhost",
+      "port": 5432,
+      "database": "walmart_db",
+      "username": "postgres",
+      "password": "postgres"
+    }
+  ]
+}
