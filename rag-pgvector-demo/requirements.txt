@@ -1,8 +1,0 @@
-langchain-core
-langchain-postgres
-langchain-huggingface
-langchain-anthropic
-sentence-transformers
-psycopg[binary]
-pandas
-python-dotenv
